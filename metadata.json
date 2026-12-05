@@ -1,0 +1,6 @@
+{
+  "name": "Bluegrid — AI Enterprise Service Blueprint Studio",
+  "description": "Structured Blueprint-as-Data studio for designing, governing, linting, diffing, and exporting executive AI enterprise service blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
